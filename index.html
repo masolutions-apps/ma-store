@@ -170,7 +170,7 @@ os.addEventListener('click',e=>{const t=e.target,g=t.closest('[data-go]');
  const b=t.closest('[data-tab]');if(b){goTab(+b.dataset.tab);return}
  const r=t.closest('[data-app]');if(r)show(r.dataset.app)});
 os.addEventListener('keydown',e=>{if(e.key==='Escape')back()});
-two.inert=true;drawHome();box.append(os);const fit=()=>os.style.setProperty('--s',box.clientWidth/394);fit();new ResizeObserver(fit).observe(box);setInterval(()=>$('.tm',os).textContent=now(),15e3);
+two.inert=true;drawHome();$('img',box).style.visibility='hidden';box.append(os);const fit=()=>os.style.setProperty('--s',box.clientWidth/394);fit();new ResizeObserver(fit).observe(box);setInterval(()=>$('.tm',os).textContent=now(),15e3);
 
 // ---- until somebody taps it, the phone shows by itself what it can do ----
 const hint=$('.hint'),HINT='Try it: tap an app or Install. It is only a preview, nothing is installed.';hint.textContent=HINT;
