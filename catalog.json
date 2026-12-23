@@ -135,6 +135,33 @@
      ]
     }
    ]
+  },
+  {
+   "id": "panel",
+   "package": "ro.matei.panel",
+   "name": "Panel",
+   "tagline": "Widgets in HyperOS and iOS style, with stacks",
+   "about": "Weather, clocks, calendar, music, batteries, photos, stocks, screen time and more, as widgets for the home screen. Put several into one stack and swipe through them, or let it turn by itself.",
+   "category": "Home screen",
+   "minSdk": 31,
+   "needs": [
+    "Weather by Open-Meteo, stocks by Yahoo Finance",
+    "Calendar, steps, screen time and music each ask for their own access, only if you use them"
+   ],
+   "versions": [
+    {
+     "name": "1.0",
+     "date": "2026-12-23",
+     "size": 2374442,
+     "sha256": "365723728f914bb4e0643c4c68d9345823f796a7f5b057e946700a17d76e1909",
+     "url": "https://github.com/mateich8/ma-store/releases/download/panel-1.0/panel-1.0.apk",
+     "notes": [
+      "First version in MA Store",
+      "Uses less memory: the app closes itself soon after you leave it",
+      "Weather starts with the city of your time zone"
+     ]
+    }
+   ]
   }
  ]
 }
