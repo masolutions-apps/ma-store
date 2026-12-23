@@ -28,6 +28,35 @@
      ]
     }
    ]
+  },
+  {
+   "id": "dial",
+   "package": "com.hyperdialer.debug",
+   "name": "Dial",
+   "tagline": "Phone app with full-screen contact photos",
+   "about": "Calls, contacts and a dial pad with search by name. A contact's photo fills the call screen, a missed call can remind you to call back later, and numbers of shops and institutions in Romania show their name even when you haven't saved them. Finds contacts saved twice and works in Android Auto.",
+   "category": "Everyday",
+   "minSdk": 34,
+   "needs": [
+    "Has to be the default phone app to handle calls",
+    "Emergency calls always go through the phone's own app",
+    "Business names: © OpenStreetMap contributors (ODbL)"
+   ],
+   "versions": [
+    {
+     "name": "1.0",
+     "date": "2026-12-23",
+     "size": 53877139,
+     "sha256": "ff7f962cf5eacd07879e018a7fd81cb2083cfc2edb8a6c85b6ae931f029b3838",
+     "url": "https://github.com/mateich8/ma-store/releases/download/dial-1.0/dial-1.0.apk",
+     "notes": [
+      "A contact's photo fills the call screen and shows in notifications",
+      "Reminders to call back later",
+      "Names of shops and institutions for numbers you haven't saved",
+      "Finds and merges duplicate contacts"
+     ]
+    }
+   ]
   }
  ]
 }
