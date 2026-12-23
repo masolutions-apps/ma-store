@@ -2,7 +2,7 @@
 
 Android apps in HyperOS 4 style, and the store that installs and updates them.
 
-**[Download MA Store](https://github.com/masolutions-apps/ma-store/releases/latest/download/ma-store.apk)** · [Web page](https://masolutions-apps.github.io/ma-store/)
+**[Download MA Store](https://github.com/masolutions-apps/ma-store/releases/latest/download/ma-store.apk)** · [Website](https://masolutions-store.pages.dev/)
 
 Works on Android 12 and newer. Open the file on your phone, allow the install, then pick the apps you want. From the store you can update an app, go back to an earlier version or uninstall it.
 
@@ -27,4 +27,4 @@ Each page says what the app does, what it can access and why, and what it sends.
 
 This repository holds the list of apps, the icons and, under Releases, every published version.
 
-Made by MA Solutions, an independent project, not connected with Xiaomi, Google, Apple, Microsoft or Moondrop. Business names in Dial: © OpenStreetMap contributors, ODbL.
+Made by [MA Solutions](https://masolutions.pages.dev/), an independent project, not connected with Xiaomi, Google, Apple, Microsoft or Moondrop. Business names in Dial: © OpenStreetMap contributors, ODbL.
