@@ -204,6 +204,17 @@
    "icon": "icons/panel-fadbe311.png",
    "versions": [
     {
+     "name": "1.0.1",
+     "date": "2026-12-23",
+     "size": 2374442,
+     "sha256": "f0b89173db28a19fdf0f1bbfb9928481eddc477637347d5a1efacc83ef554a38",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/panel-1.0.1/panel-1.0.1.apk",
+     "notes": [
+      "Stacks no longer change cards by themselves",
+      "A stack gets new data when you tap it and at midnight, then starts with the card you tapped last"
+     ]
+    },
+    {
      "name": "1.0",
      "date": "2026-12-23",
      "size": 2374442,
