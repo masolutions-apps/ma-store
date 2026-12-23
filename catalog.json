@@ -162,6 +162,33 @@
      ]
     }
    ]
+  },
+  {
+   "id": "island",
+   "package": "ro.matei.island",
+   "name": "Island",
+   "tagline": "An always-on island around the camera",
+   "about": "Keeps the island visible and fills it with what is going on: notifications, login codes you can copy, charging, deliveries, quick toggles and more. Choose which apps may use it and where it hides.",
+   "category": "Home screen",
+   "minSdk": 34,
+   "needs": [
+    "Made for Xiaomi phones with HyperOS 3 or newer",
+    "Asks for notification access; the overlay style also needs accessibility"
+   ],
+   "versions": [
+    {
+     "name": "1.0",
+     "date": "2026-12-23",
+     "size": 2146394,
+     "sha256": "8d61f73f25c16ff2a52ff3de10986c64f098f1a1a1145709d6579c1c19993eb3",
+     "url": "https://github.com/mateich8/ma-store/releases/download/island-1.0/island-1.0.apk",
+     "notes": [
+      "First version in MA Store",
+      "Smoother: runs at the screen's full speed",
+      "Login codes skip card and account numbers"
+     ]
+    }
+   ]
   }
  ]
 }
