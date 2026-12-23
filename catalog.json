@@ -318,6 +318,16 @@
    "icon": "icons/store-52469cc0.png",
    "versions": [
     {
+     "name": "1.0.4",
+     "date": "2026-12-23",
+     "size": 1838711,
+     "sha256": "7e7eecb5fb5cba50d1d415de836a6b50ddcfac6b5d5b557e17184e685737664a",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/store-1.0.4/ma-store.apk",
+     "notes": [
+      "Small fixes and improvements"
+     ]
+    },
+    {
      "name": "1.0.3",
      "date": "2026-12-23",
      "size": 1822327,
