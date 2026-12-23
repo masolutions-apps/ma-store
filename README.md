@@ -13,7 +13,7 @@ Each page says what the app does, what it can access and why, and what it sends.
 <!-- apps -->
 | | App | What it is | Internet |
 |---|---|---|---|
-| <img src="icons/files-e5688156.png" width="36" alt=""> | **[Files](https://masolutions-apps.github.io/ma-store/files/)** | File manager with a built-in viewer, editor and music player | Can’t go online |
+| <img src="icons/files-e5688156.png" width="36" alt=""> | **[Files](https://masolutions-apps.github.io/ma-store/files/)** | File manager with a built-in viewer and text editor | Can’t go online |
 | <img src="icons/folio-c23767de.png" width="36" alt=""> | **[Folio](https://masolutions-apps.github.io/ma-store/folio/)** | PDF reader, editor and scanner that never goes online | Can’t go online |
 | <img src="icons/dial-74e48a9f.png" width="36" alt=""> | **[Dial](https://masolutions-apps.github.io/ma-store/dial/)** | Phone app with full-screen contact photos | Can’t go online |
 | <img src="icons/hboard-f503c798.png" width="36" alt=""> | **[Hboard](https://masolutions-apps.github.io/ma-store/hboard/)** | Keyboard for Romanian and English, with glide typing | Goes online |

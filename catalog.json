@@ -5,8 +5,8 @@
    "id": "files",
    "package": "ro.matei.files",
    "name": "Files",
-   "tagline": "File manager with a built-in viewer, editor and music player",
-   "about": "Browse, search and tidy everything on the phone. Files opens photos, videos, PDFs and text by itself, plays music, makes and unpacks zips, and keeps deleted files in a Trash for 30 days. Sort Downloads puts loose files into folders, Clean up finds duplicates and old setup files, and the Locked folder opens with your fingerprint.",
+   "tagline": "File manager with a built-in viewer and text editor",
+   "about": "Browse, search and tidy everything on the phone. Files opens photos, videos, PDFs and text by itself, sends music to the player you choose, makes and unpacks zips, and keeps deleted files in a Trash for 30 days. Sort Downloads puts loose files into folders, Clean up finds duplicates and old setup files, and the Locked folder opens with your fingerprint.",
    "category": "Everyday",
    "minSdk": 31,
    "needs": [
@@ -15,6 +15,17 @@
    ],
    "icon": "icons/files-e5688156.png",
    "versions": [
+    {
+     "name": "1.0.2",
+     "date": "2026-12-23",
+     "size": 3463194,
+     "sha256": "bb3826bdc269d19761e3e1aa470e23fdd4b538502602d9d7d8e8744129edb148",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/files-1.0.2/files-1.0.2.apk",
+     "notes": [
+      "Music opens in your music player; the built-in player is gone",
+      "Default apps also has Music and Video"
+     ]
+    },
     {
      "name": "1.0.1",
      "date": "2026-12-23",
