@@ -227,6 +227,16 @@
    "needs": [],
    "versions": [
     {
+     "name": "1.0.1",
+     "date": "2026-12-23",
+     "size": 1822327,
+     "sha256": "33e00d01f7aa598cf72719dad02330b88b4d476687d55816531f9827d6cf52e8",
+     "url": "https://github.com/mateich8/ma-store/releases/download/store-1.0.1/ma-store.apk",
+     "notes": [
+      "New icon"
+     ]
+    },
+    {
      "name": "1.0",
      "date": "2026-12-23",
      "size": 1828539,
