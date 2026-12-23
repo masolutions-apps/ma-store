@@ -189,6 +189,32 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chueq",
+   "package": "ro.matei.chueq",
+   "name": "ChuEQ",
+   "tagline": "Equalizer for the Moondrop Chu II DSP cable",
+   "about": "Reads and changes the five-band EQ inside the cable. You hear every change at once, can compare with the EQ off, keep your own profiles, import AutoEq settings and store the result in the cable, so it works on any device.",
+   "category": "Audio",
+   "minSdk": 31,
+   "needs": [
+    "Needs the Moondrop Chu II with the DSP (USB-C) cable",
+    "It only reads the cable until you allow the first change"
+   ],
+   "versions": [
+    {
+     "name": "1.0",
+     "date": "2026-12-23",
+     "size": 2244431,
+     "sha256": "07b03231a7a9f7f86fb591402a7270bb280a8985d4c82421c675b7f4e4b671b7",
+     "url": "https://github.com/mateich8/ma-store/releases/download/chueq-1.0/chueq-1.0.apk",
+     "notes": [
+      "First version in MA Store",
+      "Shows the active profile on the island, with a switch and next profile"
+     ]
+    }
+   ]
   }
  ]
 }
