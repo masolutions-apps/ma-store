@@ -279,6 +279,17 @@
    "icon": "icons/island-de328a10.png",
    "versions": [
     {
+     "name": "1.0.1",
+     "date": "2026-12-23",
+     "size": 2146390,
+     "sha256": "76f672f04534ef53378976ed562eb7db4e126a70c72bcb042ae055212792268a",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/island-1.0.1/island-1.0.1.apk",
+     "notes": [
+      "Fixed: a finished alert could stay open and block touches at the top of the screen",
+      "Tapping the empty island no longer opens an old alert"
+     ]
+    },
+    {
      "name": "1.0",
      "date": "2026-12-23",
      "size": 2146394,
