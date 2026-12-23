@@ -31,6 +31,32 @@
    ]
   },
   {
+   "id": "folio",
+   "package": "ro.matei.folio",
+   "name": "Folio",
+   "tagline": "PDF reader, editor and scanner that never goes online",
+   "about": "Read, search, mark and sign PDFs, fill in forms and change the text of a page. Scan paper with the camera and make scans searchable, in Romanian too. Merge, split, compress, lock, compare and convert files, black out personal data for good, or let a pipeline do several steps in a row.",
+   "category": "Everyday",
+   "minSdk": 26,
+   "needs": [
+    "Works with the files you choose; access to all files is up to you",
+    "A certificate made in the app shows later changes, but it is not a qualified signature"
+   ],
+   "icon": "icons/folio-c23767de.png",
+   "versions": [
+    {
+     "name": "1.0",
+     "date": "2026-12-23",
+     "size": 34676021,
+     "sha256": "ba070f3e4c79f6a0ac06928767b6d2e53cb4efd5dca5a1fc0bae4de9eccd1578",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/folio-1.0/folio-1.0.apk",
+     "notes": [
+      "First version in MA Store"
+     ]
+    }
+   ]
+  },
+  {
    "id": "dial",
    "package": "com.hyperdialer.debug",
    "name": "Dial",
