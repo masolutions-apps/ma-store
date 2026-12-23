@@ -24,6 +24,6 @@ Each page says what the app does, what it can access and why, and what it sends.
 | <img src="icons/store-52469cc0.png" width="36" alt=""> | **[MA Store](https://mateich8.github.io/ma-store/store/)** | The place for all these apps | Goes online |
 <!-- /apps -->
 
-This repository holds the catalogue (`catalog.json`), the icons and, under Releases, every published version.
+This repository holds the list of apps, the icons and, under Releases, every published version.
 
-A personal project, not connected with Xiaomi, Google, Apple, Microsoft or Moondrop. Business names in Dial: © OpenStreetMap contributors, ODbL.
+An independent project, not connected with Xiaomi, Google, Apple, Microsoft or Moondrop. Business names in Dial: © OpenStreetMap contributors, ODbL.
