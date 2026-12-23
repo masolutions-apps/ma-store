@@ -123,6 +123,19 @@
    "icon": "icons/hboard-f503c798.png",
    "versions": [
     {
+     "name": "1.2",
+     "date": "2026-12-23",
+     "size": 28152500,
+     "sha256": "a14c0aa309475d3843faad5a02fcd449b5eef3d9f251fce373df8c0a9a109994",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/hboard-1.2/hboard-1.2.apk",
+     "notes": [
+      "Three key layouts to choose from: Gboard, HyperOS and iOS",
+      "The number row now works well with symbols and number fields: no empty row at the bottom",
+      "On the HyperOS layout, hold the comma for emoji",
+      "Small fixes to key labels and pop-ups"
+     ]
+    },
+    {
      "name": "1.1.1",
      "date": "2026-12-23",
      "size": 28152500,
