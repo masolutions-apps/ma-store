@@ -215,6 +215,28 @@
      ]
     }
    ]
+  },
+  {
+   "id": "store",
+   "package": "ro.matei.store",
+   "name": "MA Store",
+   "tagline": "The place for all these apps",
+   "about": "Installs and updates the apps, takes you back to an earlier version without losing your data, and removes what you no longer need. Every file is checked before it is installed.",
+   "category": "Store",
+   "minSdk": 31,
+   "needs": [],
+   "versions": [
+    {
+     "name": "1.0",
+     "date": "2026-12-23",
+     "size": 1825551,
+     "sha256": "5cbf8e7709ef474ad8937f4ed2841bb9d23e2abc9e76f3462f30358845cf1d75",
+     "url": "https://github.com/mateich8/ma-store/releases/download/store-1.0/ma-store.apk",
+     "notes": [
+      "First version"
+     ]
+    }
+   ]
   }
  ]
 }
