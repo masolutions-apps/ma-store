@@ -110,6 +110,31 @@
      ]
     }
    ]
+  },
+  {
+   "id": "class",
+   "package": "ro.matei.classes",
+   "name": "Class",
+   "tagline": "Timetable and homework, with odd and even weeks",
+   "about": "Today's classes, what comes next and what is due. Handles odd and even weeks and holidays, imports a timetable from the calendar, reminds you of homework, and can pick up new assignments from Microsoft Teams notifications.",
+   "category": "Everyday",
+   "minSdk": 31,
+   "needs": [
+    "Homework from Teams needs notification access; it stays on the phone"
+   ],
+   "versions": [
+    {
+     "name": "1.0",
+     "date": "2026-12-23",
+     "size": 2269911,
+     "sha256": "2eedf64dbf4feb2b5560f174afe7f1a1a5f4cfe0308376744508cc4faa4851c5",
+     "url": "https://github.com/mateich8/ma-store/releases/download/class-1.0/class-1.0.apk",
+     "notes": [
+      "First version in MA Store",
+      "Reminders ring on time even when the phone is asleep"
+     ]
+    }
+   ]
   }
  ]
 }
