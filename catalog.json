@@ -16,6 +16,17 @@
    "icon": "icons/files-e5688156.png",
    "versions": [
     {
+     "name": "1.0.1",
+     "date": "2026-12-23",
+     "size": 4048715,
+     "sha256": "fc135f3b56804ec35ecb2c429076860bf8f8c1ff305dd1926f74cfce40a5a6cb",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/files-1.0.1/files-1.0.1.apk",
+     "notes": [
+      "A PDF, Word, PowerPoint or Excel document opened in another app, like Folio, can be saved back over the original",
+      "The PDF viewer shows highlights, notes, stamps and typed text, and updates when the file was changed"
+     ]
+    },
+    {
      "name": "1.0",
      "date": "2026-12-23",
      "size": 4048715,
