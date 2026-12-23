@@ -229,11 +229,11 @@
     {
      "name": "1.0",
      "date": "2026-12-23",
-     "size": 1825551,
-     "sha256": "5cbf8e7709ef474ad8937f4ed2841bb9d23e2abc9e76f3462f30358845cf1d75",
+     "size": 1828539,
+     "sha256": "c7876946cbddaf9322559c10911ee42699d0a709e9a329ea34428429964c4818",
      "url": "https://github.com/mateich8/ma-store/releases/download/store-1.0/ma-store.apk",
      "notes": [
-      "First version"
+      "Install, update, go back to an earlier version or uninstall, all in one place"
      ]
     }
    ]
