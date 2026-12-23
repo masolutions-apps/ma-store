@@ -248,9 +248,9 @@ const make=()=>{const k=val('kind').value,a=val('app'),o={_subject:`[${k}] ${a.v
 f.addEventListener('submit',async e=>{e.preventDefault();if(busy)return;
  if(!area.value.trim())return wrong(area,'Write a few words first.');if(mail.value.trim()&&!mail.checkValidity())return wrong(mail,'This email address doesn’t look right.');
  if($('[name=website]').value)return done(); // filled in by a robot: people never see that field
- busy=true;btn.disabled=true;btn.classList.add('busy');$('.send b').textContent='Sending…';$('.fail').hidden=true;say.textContent='';const stop=new AbortController,t=setTimeout(()=>stop.abort(),20000);
+ busy=true;btn.disabled=true;btn.classList.add('busy');$('.send b').textContent='Sending…';$('.fail').hidden=true;say.textContent='';const stop=new AbortController,t=setTimeout(()=>stop.abort(),45000),slow=setTimeout(()=>$('.send b').textContent='Still sending…',6000);
  let ok=false;try{const [r]=await Promise.all([fetch(f.dataset.url+to,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(make()),signal:stop.signal}),wait(window.motion?.on?700:0)]);const j=await r.json();ok=r.ok&&String(j.success)==='true'}catch(x){}
- clearTimeout(t);busy=false;btn.disabled=false;btn.classList.remove('busy');$('.send b').textContent='Send';if(ok)done();else{$('.fail').hidden=false;$('.addr').textContent=to;$('.addr').href='mailto:'+to}});
+ clearTimeout(t);clearTimeout(slow);busy=false;btn.disabled=false;btn.classList.remove('busy');$('.send b').textContent='Send';if(ok)done();else{$('.fail').hidden=false;$('.addr').textContent=to;$('.addr').href='mailto:'+to}});
 function done(){f.classList.add('sent');$('.form').inert=true;const d=$('.done');d.hidden=false;d.focus({preventScroll:true});d.scrollIntoView({block:'center',behavior:window.motion?.on?'smooth':'auto'})}
 $('.again').addEventListener('click',()=>{f.classList.remove('sent');$('.form').inert=false;$('.done').hidden=true;area.value='';paint();area.focus()});
 $('.copy').addEventListener('click',async e=>{const m=make();try{await navigator.clipboard.writeText(`${m._subject}\n\n${m.message}`);e.target.textContent='Copied'}catch(x){e.target.textContent='Copy it by hand'}setTimeout(()=>e.target.textContent='Copy the message',1800)});
