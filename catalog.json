@@ -84,6 +84,32 @@
      ]
     }
    ]
+  },
+  {
+   "id": "reminders",
+   "package": "ro.matei.nudge",
+   "name": "Reminders",
+   "tagline": "Lists and reminders you write the way you say them",
+   "about": "Write \"call mom tomorrow at 6\" and the date and time are filled in, in English or Romanian. Lists with sections, subtasks, tags, repeats and early alerts, Done and Later right in the notification, and a backup you can save to a file.",
+   "category": "Everyday",
+   "minSdk": 31,
+   "needs": [
+    "Allow notifications, and turn on Autostart on Xiaomi phones, so it rings on time"
+   ],
+   "versions": [
+    {
+     "name": "1.0",
+     "date": "2026-12-23",
+     "size": 2461274,
+     "sha256": "fc85be734870bb6a3388d0ecdc235d32b51d28314681711a3992b82e3eef640a",
+     "url": "https://github.com/mateich8/ma-store/releases/download/reminders-1.0/reminders-1.0.apk",
+     "notes": [
+      "First version in MA Store",
+      "Reminders show on the island, with Done and Later",
+      "Share a link or a photo from another app into a reminder"
+     ]
+    }
+   ]
   }
  ]
 }
