@@ -15,5 +15,5 @@ ol{margin:0;padding:10px 0 10px 20px}li{padding:4px 0}footer{color:var(--soft);f
 <h2>Apps</h2><div class="card" id="apps">Loading…</div>
 <footer>A personal project. Not connected with Xiaomi, Google, Apple, Microsoft or Moondrop.</footer>
 </main><script>
-fetch('catalog.json').then(r=>r.json()).then(k=>{const b=document.getElementById('apps');b.textContent='';for(const a of k.apps.filter(a=>a.id!='store')){const d=document.createElement('div'),i=new Image,t=document.createElement('div'),n=document.createElement('b'),s=document.createElement('span');d.className='app';i.src='icons/'+a.id+'.png';i.alt='';n.textContent=a.name;s.textContent=a.tagline;t.append(n,s);d.append(i,t);b.append(d)}}).catch(()=>{document.getElementById('apps').textContent='The list could not be loaded.'})
+fetch('catalog.json').then(r=>r.json()).then(k=>{const b=document.getElementById('apps');b.textContent='';for(const a of k.apps.filter(a=>a.id!='store')){const d=document.createElement('div'),i=new Image,t=document.createElement('div'),n=document.createElement('b'),s=document.createElement('span');d.className='app';i.src=a.icon||'icons/'+a.id+'.png';i.alt='';n.textContent=a.name;s.textContent=a.tagline;t.append(n,s);d.append(i,t);b.append(d)}}).catch(()=>{document.getElementById('apps').textContent='The list could not be loaded.'})
 </script></body></html>

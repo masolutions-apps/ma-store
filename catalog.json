@@ -13,6 +13,7 @@
     "Asks for access to all files",
     "Uninstalling it deletes what is in the Locked folder"
    ],
+   "icon": "icons/files-e5688156.png",
    "versions": [
     {
      "name": "1.0",
@@ -42,6 +43,7 @@
     "Emergency calls always go through the phone's own app",
     "Business names: © OpenStreetMap contributors (ODbL)"
    ],
+   "icon": "icons/dial-74e48a9f.png",
    "versions": [
     {
      "name": "1.0",
@@ -70,6 +72,7 @@
     "Turn it on in the list of keyboards, then choose it; the app shows how",
     "Emoji mixes load their pictures from the internet; that can be turned off"
    ],
+   "icon": "icons/hboard-f503c798.png",
    "versions": [
     {
      "name": "1.0",
@@ -96,6 +99,7 @@
    "needs": [
     "Allow notifications, and turn on Autostart on Xiaomi phones, so it rings on time"
    ],
+   "icon": "icons/reminders-af962bf3.png",
    "versions": [
     {
      "name": "1.0",
@@ -122,6 +126,7 @@
    "needs": [
     "Homework from Teams needs notification access; it stays on the phone"
    ],
+   "icon": "icons/class-3a09755b.png",
    "versions": [
     {
      "name": "1.0",
@@ -148,6 +153,7 @@
     "Weather by Open-Meteo, stocks by Yahoo Finance",
     "Calendar, steps, screen time and music each ask for their own access, only if you use them"
    ],
+   "icon": "icons/panel-fadbe311.png",
    "versions": [
     {
      "name": "1.0",
@@ -175,6 +181,7 @@
     "Made for Xiaomi phones with HyperOS 3 or newer",
     "Asks for notification access; the overlay style also needs accessibility"
    ],
+   "icon": "icons/island-de328a10.png",
    "versions": [
     {
      "name": "1.0",
@@ -202,6 +209,7 @@
     "Needs the Moondrop Chu II with the DSP (USB-C) cable",
     "It only reads the cable until you allow the first change"
    ],
+   "icon": "icons/chueq-3e2f5b88.png",
    "versions": [
     {
      "name": "1.0",
@@ -225,7 +233,18 @@
    "category": "Store",
    "minSdk": 31,
    "needs": [],
+   "icon": "icons/store-52469cc0.png",
    "versions": [
+    {
+     "name": "1.0.2",
+     "date": "2026-12-23",
+     "size": 1822327,
+     "sha256": "6fa370a94302e13839319a08ff38cdd824af18655a24598d927991d4e41116e4",
+     "url": "https://github.com/mateich8/ma-store/releases/download/store-1.0.2/ma-store.apk",
+     "notes": [
+      "New icons show up right away"
+     ]
+    },
     {
      "name": "1.0.1",
      "date": "2026-12-23",
