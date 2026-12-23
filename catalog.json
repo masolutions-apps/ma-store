@@ -79,6 +79,33 @@
    ]
   },
   {
+   "id": "play",
+   "package": "ro.matei.play",
+   "name": "Play",
+   "tagline": "Player for the music and films on your phone",
+   "about": "Your albums, playlists and films on one shelf. Films go on where you left them, float in a small window, and take subtitles from a file or from inside the film, in the size, colour and place you like. Old Romanian subtitles show ș and ț correctly. Plays HDR, and sound formats many phones leave silent, such as DTS and TrueHD.",
+   "category": "Everyday",
+   "minSdk": 31,
+   "needs": [
+    "Asks for access to the music and videos on the phone",
+    "Needs a phone with a 64-bit ARM processor",
+    "HDR and Dolby formats depend on what your phone supports"
+   ],
+   "icon": "icons/play-830ac472.png",
+   "versions": [
+    {
+     "name": "1.0",
+     "date": "2026-12-23",
+     "size": 8801637,
+     "sha256": "e52b5a34fa95a62180c7b3f34bd4fd78c0dc627a1b9aee533c1ce372af15d27c",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/play-1.0/play-1.0.apk",
+     "notes": [
+      "First version in MA Store"
+     ]
+    }
+   ]
+  },
+  {
    "id": "dial",
    "package": "com.hyperdialer.debug",
    "name": "Dial",
