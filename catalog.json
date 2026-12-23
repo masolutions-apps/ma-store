@@ -57,6 +57,33 @@
      ]
     }
    ]
+  },
+  {
+   "id": "hboard",
+   "package": "ro.matei.hboard",
+   "name": "Hboard",
+   "tagline": "Keyboard for Romanian and English, with glide typing",
+   "about": "Types Romanian and English at the same time, with suggestions, glide typing, a clipboard that keeps pictures, text shortcuts, emoji mixes and stickers cut from your photos. The look, the size, the toolbar and the corners are yours to set.",
+   "category": "Everyday",
+   "minSdk": 31,
+   "needs": [
+    "Turn it on in the list of keyboards, then choose it; the app shows how",
+    "Emoji mixes load their pictures from the internet; that can be turned off"
+   ],
+   "versions": [
+    {
+     "name": "1.0",
+     "date": "2026-12-23",
+     "size": 25812815,
+     "sha256": "c6f5e229f289c2918a9ceb92ba27ecbf4730de39f7c4467569ba8b3d45bf6f50",
+     "url": "https://github.com/mateich8/ma-store/releases/download/hboard-1.0/hboard-1.0.apk",
+     "notes": [
+      "Emoji mixes: pick two emoji and get a sticker",
+      "Taller emoji and clipboard panels",
+      "Undo after deleting from the clipboard"
+     ]
+    }
+   ]
   }
  ]
 }
