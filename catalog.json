@@ -1,1 +1,33 @@
-{"format":1,"apps":[]}
+{
+ "format": 1,
+ "apps": [
+  {
+   "id": "files",
+   "package": "ro.matei.files",
+   "name": "Files",
+   "tagline": "File manager with a built-in viewer, editor and music player",
+   "about": "Browse, search and tidy everything on the phone. Files opens photos, videos, PDFs and text by itself, plays music, makes and unpacks zips, and keeps deleted files in a Trash for 30 days. Sort Downloads puts loose files into folders, Clean up finds duplicates and old setup files, and the Locked folder opens with your fingerprint.",
+   "category": "Everyday",
+   "minSdk": 31,
+   "needs": [
+    "Asks for access to all files",
+    "Uninstalling it deletes what is in the Locked folder"
+   ],
+   "versions": [
+    {
+     "name": "1.0",
+     "date": "2026-12-23",
+     "size": 4048715,
+     "sha256": "d2306a5d3fc15acc0093b825c7f3fd70f54b0c713261384fcdadf784ba85b596",
+     "url": "https://github.com/mateich8/ma-store/releases/download/files-1.0/files-1.0.apk",
+     "notes": [
+      "Sort Downloads puts loose files into folders, by name or type",
+      "Folders can go on the home screen",
+      "Share photos and videos without location and camera details",
+      "Always open PDF, Word, PowerPoint and Excel files in the app you choose"
+     ]
+    }
+   ]
+  }
+ ]
+}
