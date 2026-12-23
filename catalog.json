@@ -113,7 +113,7 @@
    "package": "ro.matei.hboard",
    "name": "Hboard",
    "tagline": "A keyboard that fits you",
-   "about": "Fast typing in Romanian and English, with a look you can make your own.",
+   "about": "Fast typing in fifteen languages, with a look you can make your own.",
    "category": "Everyday",
    "minSdk": 31,
    "needs": [
@@ -122,6 +122,19 @@
    ],
    "icon": "icons/hboard-f503c798.png",
    "versions": [
+    {
+     "name": "1.1",
+     "date": "2026-12-23",
+     "size": 28152500,
+     "sha256": "5cdb80608eb476ac2437dbacd4f3878bf72d75803e2ddedb30bcbb3681fab2b1",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/hboard-1.1/hboard-1.1.apk",
+     "notes": [
+      "Type in fifteen languages and choose yours at the first start or in Languages",
+      "Emoji mixes no longer move the keyboard while you tap",
+      "Sharper emoji",
+      "Faster, and lighter on memory"
+     ]
+    },
     {
      "name": "1.0",
      "date": "2026-12-23",
