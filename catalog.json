@@ -123,6 +123,16 @@
    "icon": "icons/hboard-f503c798.png",
    "versions": [
     {
+     "name": "1.1.1",
+     "date": "2026-12-23",
+     "size": 28152500,
+     "sha256": "cbe46cf8c1933f98c4dd47d835200b0b0008532d0e7e353f949226813811bc08",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/hboard-1.1.1/hboard-1.1.1.apk",
+     "notes": [
+      "Suggestions now show in Instagram messages"
+     ]
+    },
+    {
      "name": "1.1",
      "date": "2026-12-23",
      "size": 28152500,
