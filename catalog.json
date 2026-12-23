@@ -20,7 +20,7 @@
      "date": "2026-12-23",
      "size": 4048715,
      "sha256": "d2306a5d3fc15acc0093b825c7f3fd70f54b0c713261384fcdadf784ba85b596",
-     "url": "https://github.com/mateich8/ma-store/releases/download/files-1.0/files-1.0.apk",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/files-1.0/files-1.0.apk",
      "notes": [
       "Sort Downloads puts loose files into folders, by name or type",
       "Folders can go on the home screen",
@@ -50,7 +50,7 @@
      "date": "2026-12-23",
      "size": 53877139,
      "sha256": "ff7f962cf5eacd07879e018a7fd81cb2083cfc2edb8a6c85b6ae931f029b3838",
-     "url": "https://github.com/mateich8/ma-store/releases/download/dial-1.0/dial-1.0.apk",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/dial-1.0/dial-1.0.apk",
      "notes": [
       "A contact's photo fills the call screen and shows in notifications",
       "Reminders to call back later",
@@ -79,7 +79,7 @@
      "date": "2026-12-23",
      "size": 25812815,
      "sha256": "c6f5e229f289c2918a9ceb92ba27ecbf4730de39f7c4467569ba8b3d45bf6f50",
-     "url": "https://github.com/mateich8/ma-store/releases/download/hboard-1.0/hboard-1.0.apk",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/hboard-1.0/hboard-1.0.apk",
      "notes": [
       "Emoji mixes: pick two emoji and get a sticker",
       "Taller emoji and clipboard panels",
@@ -106,7 +106,7 @@
      "date": "2026-12-23",
      "size": 2461274,
      "sha256": "fc85be734870bb6a3388d0ecdc235d32b51d28314681711a3992b82e3eef640a",
-     "url": "https://github.com/mateich8/ma-store/releases/download/reminders-1.0/reminders-1.0.apk",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/reminders-1.0/reminders-1.0.apk",
      "notes": [
       "First version in MA Store",
       "Reminders show on the island, with Done and Later",
@@ -133,7 +133,7 @@
      "date": "2026-12-23",
      "size": 2269911,
      "sha256": "2eedf64dbf4feb2b5560f174afe7f1a1a5f4cfe0308376744508cc4faa4851c5",
-     "url": "https://github.com/mateich8/ma-store/releases/download/class-1.0/class-1.0.apk",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/class-1.0/class-1.0.apk",
      "notes": [
       "First version in MA Store",
       "Reminders ring on time even when the phone is asleep"
@@ -160,7 +160,7 @@
      "date": "2026-12-23",
      "size": 2374442,
      "sha256": "365723728f914bb4e0643c4c68d9345823f796a7f5b057e946700a17d76e1909",
-     "url": "https://github.com/mateich8/ma-store/releases/download/panel-1.0/panel-1.0.apk",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/panel-1.0/panel-1.0.apk",
      "notes": [
       "First version in MA Store",
       "Uses less memory: the app closes itself soon after you leave it",
@@ -188,7 +188,7 @@
      "date": "2026-12-23",
      "size": 2146394,
      "sha256": "8d61f73f25c16ff2a52ff3de10986c64f098f1a1a1145709d6579c1c19993eb3",
-     "url": "https://github.com/mateich8/ma-store/releases/download/island-1.0/island-1.0.apk",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/island-1.0/island-1.0.apk",
      "notes": [
       "First version in MA Store",
       "Smoother: runs at the screen's full speed",
@@ -216,7 +216,7 @@
      "date": "2026-12-23",
      "size": 2244431,
      "sha256": "07b03231a7a9f7f86fb591402a7270bb280a8985d4c82421c675b7f4e4b671b7",
-     "url": "https://github.com/mateich8/ma-store/releases/download/chueq-1.0/chueq-1.0.apk",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/chueq-1.0/chueq-1.0.apk",
      "notes": [
       "First version in MA Store",
       "Shows the active profile on the island, with a switch and next profile"
@@ -236,11 +236,21 @@
    "icon": "icons/store-52469cc0.png",
    "versions": [
     {
+     "name": "1.0.3",
+     "date": "2026-12-23",
+     "size": 1822327,
+     "sha256": "6999d4fa4bfb21fe10f4fa6c64727dc96564fc94f2cab50be6bc6a26e31cf529",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/store-1.0.3/ma-store.apk",
+     "notes": [
+      "Moved to the new address of MA Solutions"
+     ]
+    },
+    {
      "name": "1.0.2",
      "date": "2026-12-23",
      "size": 1822327,
      "sha256": "6fa370a94302e13839319a08ff38cdd824af18655a24598d927991d4e41116e4",
-     "url": "https://github.com/mateich8/ma-store/releases/download/store-1.0.2/ma-store.apk",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/store-1.0.2/ma-store.apk",
      "notes": [
       "New icons show up right away"
      ]
@@ -250,7 +260,7 @@
      "date": "2026-12-23",
      "size": 1822327,
      "sha256": "33e00d01f7aa598cf72719dad02330b88b4d476687d55816531f9827d6cf52e8",
-     "url": "https://github.com/mateich8/ma-store/releases/download/store-1.0.1/ma-store.apk",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/store-1.0.1/ma-store.apk",
      "notes": [
       "New icon"
      ]
@@ -260,7 +270,7 @@
      "date": "2026-12-23",
      "size": 1828539,
      "sha256": "c7876946cbddaf9322559c10911ee42699d0a709e9a329ea34428429964c4818",
-     "url": "https://github.com/mateich8/ma-store/releases/download/store-1.0/ma-store.apk",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/store-1.0/ma-store.apk",
      "notes": [
       "Install, update, go back to an earlier version or uninstall, all in one place"
      ]
