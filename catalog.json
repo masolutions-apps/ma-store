@@ -94,6 +94,17 @@
    "icon": "icons/dial-74e48a9f.png",
    "versions": [
     {
+     "name": "1.1.2",
+     "date": "2026-12-24",
+     "size": 53959059,
+     "sha256": "bf6c43589a3de4562e3db075f38732ec2c4030444fd5186e59de19215da81564",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/dial-1.1.2/dial-1.1.2.apk",
+     "notes": [
+      "Small contact photos are no longer stretched over the whole call screen: they stay sharp in the middle and fade into a blur above and below",
+      "Photos with enough detail still fill the screen, and can't be zoomed in until the pixels show"
+     ]
+    },
+    {
      "name": "1.1.1",
      "date": "2026-12-24",
      "size": 53959059,
