@@ -310,6 +310,16 @@
    "icon": "icons/island-de328a10.png",
    "versions": [
     {
+     "name": "1.0.3",
+     "date": "2026-12-24",
+     "size": 2146390,
+     "sha256": "7be881c945b64c14c83bc9a9e3ea344f8dae4741c6a7c924e32d8d631b8d6817",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/island-1.0.3/island-1.0.3.apk",
+     "notes": [
+      "Fixed: the island could stay hidden after a music or video app was closed"
+     ]
+    },
+    {
      "name": "1.0.2",
      "date": "2026-12-24",
      "size": 2146390,
