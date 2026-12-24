@@ -217,6 +217,17 @@
    "icon": "icons/reminders-af962bf3.png",
    "versions": [
     {
+     "name": "1.0.1",
+     "date": "2026-12-24",
+     "size": 2461266,
+     "sha256": "a8b96e3206732a62e2addd32f5e741d14563362944b0d7b00f3a14120bbced45",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/reminders-1.0.1/reminders-1.0.1.apk",
+     "notes": [
+      "New icon",
+      "The island steps aside while Reminders is open and comes back when you leave"
+     ]
+    },
+    {
      "name": "1.0",
      "date": "2026-12-23",
      "size": 2461274,
