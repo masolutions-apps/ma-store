@@ -279,6 +279,17 @@
    "icon": "icons/island-de328a10.png",
    "versions": [
     {
+     "name": "1.0.2",
+     "date": "2026-12-24",
+     "size": 2146390,
+     "sha256": "b8516399ca933db01e81ae94d72e1f13fac6732a89085356c42e345403d08881",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/island-1.0.2/island-1.0.2.apk",
+     "notes": [
+      "Fixed: part of the screen could stop responding after leaving Island through Recents",
+      "The test island now shows once you are back on the home screen"
+     ]
+    },
+    {
      "name": "1.0.1",
      "date": "2026-12-23",
      "size": 2146390,
