@@ -244,6 +244,16 @@
    "icon": "icons/class-3a09755b.png",
    "versions": [
     {
+     "name": "1.0.1",
+     "date": "2026-12-24",
+     "size": 2269923,
+     "sha256": "2f3484144280dd5f57502b6748a711bd7e06136d26c1d8d7fa11e232fcf32fc3",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/class-1.0.1/class-1.0.1.apk",
+     "notes": [
+      "Fixed: the screen could stop responding in places after leaving Class through Recents"
+     ]
+    },
+    {
      "name": "1.0",
      "date": "2026-12-23",
      "size": 2269911,
