@@ -391,6 +391,16 @@
    "icon": "icons/chueq-3e2f5b88.png",
    "versions": [
     {
+     "name": "1.0.1",
+     "date": "2026-12-24",
+     "size": 2244435,
+     "sha256": "6b1bc5da38f81907da2a635b8e603d4024e99674918bd329eddd2f50ed86e7d9",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/chueq-1.0.1/chueq-1.0.1.apk",
+     "notes": [
+      "The cable message on the island goes away when you open ChuEQ"
+     ]
+    },
+    {
      "name": "1.0",
      "date": "2026-12-23",
      "size": 2244431,
