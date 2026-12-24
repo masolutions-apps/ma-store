@@ -123,6 +123,20 @@
    "icon": "icons/hboard-f503c798.png",
    "versions": [
     {
+     "name": "1.3",
+     "date": "2026-12-24",
+     "size": 28168884,
+     "sha256": "bdc45bd4fd6da94a404ea3e3fccd5329e82a70d5297fc9e6d8aad45b6ede22b0",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/hboard-1.3/hboard-1.3.apk",
+     "notes": [
+      "New emoji menu, made to match the key layout: Gboard, HyperOS or iOS",
+      "Emoji Kitchen has its own page: look through mixes, see the recent ones and save the ones you like",
+      "Emoji Kitchen mixes above your recent emoji on the Gboard layout, where the app takes pictures",
+      "More text faces, sorted by mood",
+      "Lighter on memory"
+     ]
+    },
+    {
      "name": "1.2",
      "date": "2026-12-23",
      "size": 28152500,
