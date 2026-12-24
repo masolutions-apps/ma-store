@@ -94,6 +94,23 @@
    "icon": "icons/dial-74e48a9f.png",
    "versions": [
     {
+     "name": "1.1",
+     "date": "2026-12-24",
+     "size": 53946771,
+     "sha256": "c069dd154aeaa33eb1a40759b003555cf10993fd94a69361ca39989034501ce3",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/dial-1.1/dial-1.1.apk",
+     "notes": [
+      "Says why a call failed or dropped, with a tone and the next step at hand",
+      "Block numbers from your calls and contacts",
+      "Speed dial: hold 2 to 9 on the dial pad",
+      "A ringtone and photo for each contact, from the list or from your files",
+      "Silence unknown callers, or turn the phone over to stop it ringing",
+      "Your own quick replies for declined calls",
+      "WhatsApp calls from a contact, and contact sharing",
+      "Can keep trying while a line is busy"
+     ]
+    },
+    {
      "name": "1.0",
      "date": "2026-12-23",
      "size": 53877139,
