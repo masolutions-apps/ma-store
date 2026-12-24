@@ -94,6 +94,20 @@
    "icon": "icons/dial-74e48a9f.png",
    "versions": [
     {
+     "name": "1.1.1",
+     "date": "2026-12-24",
+     "size": 53959059,
+     "sha256": "4f9d34c606c2fca24ad654dfbaa18bf5adb5428201c25c5b9c79676db02720a6",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/dial-1.1.1/dial-1.1.1.apk",
+     "notes": [
+      "A contact's photo now fills the whole call screen, sharp and centred on the face",
+      "New Call screen page for each contact, under More options: move and zoom the photo, pick the colour and size of the name, or use a coloured background",
+      "Choose a photo in Dial and calls show it in full quality",
+      "The photo is ready sooner when a call comes in",
+      "The Settings icon matches the other apps"
+     ]
+    },
+    {
      "name": "1.1",
      "date": "2026-12-24",
      "size": 53946771,
