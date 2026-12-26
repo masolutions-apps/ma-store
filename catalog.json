@@ -16,6 +16,18 @@
    "icon": "icons/files-e5688156.png",
    "versions": [
     {
+     "name": "1.0.4",
+     "date": "2026-12-26",
+     "size": 3804597,
+     "sha256": "18e9c5cee53aac8bd1b4f485cfef2dc5d25540606768e505165b75d1e8791cb9",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/files-1.0.4/files-1.0.4.apk",
+     "notes": [
+      "Going back is smoother and follows your finger",
+      "Going back twice quickly no longer mixes the pages",
+      "Home and Folder sizes stay where you left them"
+     ]
+    },
+    {
      "name": "1.0.3",
      "date": "2026-12-26",
      "size": 3804597,
