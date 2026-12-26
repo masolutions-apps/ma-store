@@ -214,6 +214,17 @@
    "icon": "icons/hboard-f503c798.png",
    "versions": [
     {
+     "name": "1.3.2",
+     "date": "2026-12-26",
+     "size": 28788655,
+     "sha256": "6a608c11d14a664e590c34d88542d667695f0d206f330024d8a605cde56c87fa",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/hboard-1.3.2/hboard-1.3.2.apk",
+     "notes": [
+      "After you send a message, the emoji close and the letters come back. You can turn this off on the Emoji page",
+      "The settings are rebuilt: smoother pages, a way back that follows your finger, new glass sheets"
+     ]
+    },
+    {
      "name": "1.3.1",
      "date": "2026-12-26",
      "size": 28168884,
