@@ -16,6 +16,16 @@
    "icon": "icons/files-e5688156.png",
    "versions": [
     {
+     "name": "1.0.5",
+     "date": "2026-12-26",
+     "size": 3804597,
+     "sha256": "5525b687f0c49215019b6ca704b0c562391073e9f2349f967a99ff996bbc2265",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/files-1.0.5/files-1.0.5.apk",
+     "notes": [
+      "Menus and panels now have depth: a soft shadow under them and light along the upper edge"
+     ]
+    },
+    {
      "name": "1.0.4",
      "date": "2026-12-26",
      "size": 3804597,
