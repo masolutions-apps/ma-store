@@ -128,6 +128,21 @@
    "icon": "icons/dial-74e48a9f.png",
    "versions": [
     {
+     "name": "1.2",
+     "date": "2026-12-26",
+     "size": 4390653,
+     "sha256": "ea5d1054085bd79fc8cc4a79c45d5213403154245c42428d729c7c4ab4fd21fa",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/dial-1.2/dial-1.2.apk",
+     "notes": [
+      "New screens built from the ground up: smoother lists, a tab bar you can drag, and going back follows your finger",
+      "Buttons in a call are now made of the same glass as the bottom bar, and follow the Glass setting",
+      "Menus and panels now have depth: a soft shadow under them and light along the upper edge",
+      "A dark app icon to choose in Settings, under Appearance",
+      "Much smaller: about 4 MB instead of 54",
+      "Your settings, reminders and quick replies stay as they were"
+     ]
+    },
+    {
      "name": "1.1.2",
      "date": "2026-12-24",
      "size": 53959059,
