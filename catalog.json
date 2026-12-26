@@ -16,6 +16,18 @@
    "icon": "icons/files-e5688156.png",
    "versions": [
     {
+     "name": "1.0.3",
+     "date": "2026-12-26",
+     "size": 3804597,
+     "sha256": "c63bddecbe3d77b7c067eaa4f9e8adb7f34db8ea0d6a344fcd3fe26ee5e52b80",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/files-1.0.3/files-1.0.3.apk",
+     "notes": [
+      "Clearer glass and smoother movement, with everything still in its place",
+      "The bars at the bottom now look the same on every screen",
+      "The photo, video and PDF viewer stays dark in the light theme too"
+     ]
+    },
+    {
      "name": "1.0.2",
      "date": "2026-12-23",
      "size": 3463194,
