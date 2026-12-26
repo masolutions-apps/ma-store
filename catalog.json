@@ -392,6 +392,17 @@
    "icon": "icons/island-de328a10.png",
    "versions": [
     {
+     "name": "1.0.4",
+     "date": "2026-12-26",
+     "size": 2146390,
+     "sha256": "aed04954fdd90bd8346a7196799a253c6929f3136e1582df1dabe71d204f46fe",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/island-1.0.4/island-1.0.4.apk",
+     "notes": [
+      "Fixed: a finished alert could stay on the island and block touches while switching apps",
+      "The pill comes back sooner after Do Not Disturb or silent mode is switched"
+     ]
+    },
+    {
      "name": "1.0.3",
      "date": "2026-12-24",
      "size": 2146390,
