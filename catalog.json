@@ -214,6 +214,17 @@
    "icon": "icons/hboard-f503c798.png",
    "versions": [
     {
+     "name": "1.3.4",
+     "date": "2026-12-27",
+     "size": 28788655,
+     "sha256": "4a4b1dc4bcb5c0d219c3cc12d816e2ad06a67e8a682e2e5c8706a9171e2adcdb",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/hboard-1.3.4/hboard-1.3.4.apk",
+     "notes": [
+      "The iOS emoji menu is much lower: the extra row at the bottom is gone, and ABC now stands beside the categories",
+      "Smaller category icons in one-hand mode, so they no longer touch"
+     ]
+    },
+    {
      "name": "1.3.3",
      "date": "2026-12-27",
      "size": 28788655,
