@@ -214,6 +214,17 @@
    "icon": "icons/hboard-f503c798.png",
    "versions": [
     {
+     "name": "1.3.5",
+     "date": "2026-12-27",
+     "size": 28788655,
+     "sha256": "f886d4b223fd522dde407d23e5a3139d79917335ac583cdd763a3c96a7c83b69",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/hboard-1.3.5/hboard-1.3.5.apk",
+     "notes": [
+      "Pick emoji in Emoji Kitchen is rebuilt: the sum stands on one row, and full rows of emoji with categories take the rest",
+      "Find an emoji for a mix by its name, in English or Romanian"
+     ]
+    },
+    {
      "name": "1.3.4",
      "date": "2026-12-27",
      "size": 28788655,
