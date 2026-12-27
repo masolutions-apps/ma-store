@@ -214,6 +214,17 @@
    "icon": "icons/hboard-f503c798.png",
    "versions": [
     {
+     "name": "1.3.3",
+     "date": "2026-12-27",
+     "size": 28788655,
+     "sha256": "ebc54023bff691c89dac7d459bd054ad4e54111f888b15fbc9501072bb8aaaf1",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/hboard-1.3.3/hboard-1.3.3.apk",
+     "notes": [
+      "The iOS emoji menu now follows iOS 26: four rows, Apple's categories, a Kitchen button, and ABC with dictation below",
+      "The HyperOS emoji menu now follows HyperOS 4: a switch for Emoji, Kaomoji, Kitchen and Stickers, five rows, and categories as words"
+     ]
+    },
+    {
      "name": "1.3.2",
      "date": "2026-12-26",
      "size": 28788655,
