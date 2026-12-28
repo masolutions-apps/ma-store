@@ -22,6 +22,7 @@ Each page says what the app does, what it can access and why, and what it sends.
 | <img src="icons/panel-fadbe311.png" width="36" alt=""> | **[Panel](https://masolutions-store.pages.dev/panel/)** | Widgets for your home screen | Goes online |
 | <img src="icons/island-de328a10.png" width="36" alt=""> | **[Island](https://masolutions-store.pages.dev/island/)** | What matters now, always in sight | Can’t go online |
 | <img src="icons/chueq-3e2f5b88.png" width="36" alt=""> | **[ChuEQ](https://masolutions-store.pages.dev/chueq/)** | Make your earphones sound your way | Can’t go online |
+| <img src="icons/hardwired-88227415.png" width="36" alt=""> | **[Hardwired](https://masolutions-store.pages.dev/hardwired/)** | Your phone, on your Mac | Goes online |
 | <img src="icons/store-52469cc0.png" width="36" alt=""> | **[MA Store](https://masolutions-store.pages.dev/store/)** | The home of our apps | Goes online |
 <!-- /apps -->
 

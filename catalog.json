@@ -555,6 +555,33 @@
    ]
   },
   {
+   "id": "hardwired",
+   "package": "com.matei.hardwired",
+   "name": "Hardwired",
+   "tagline": "Your phone, on your Mac",
+   "about": "See your notifications on your Mac and answer from there, send files both ways and share what you copy.",
+   "category": "Everyday",
+   "minSdk": 31,
+   "needs": [
+    "Works together with the free Hardwired app for Mac: masolutions-hardwired.pages.dev",
+    "The phone and the Mac have to be on the same Wi-Fi",
+    "Needs a phone with a 64-bit ARM processor"
+   ],
+   "icon": "icons/hardwired-88227415.png",
+   "versions": [
+    {
+     "name": "1.0",
+     "date": "2026-12-28",
+     "size": 2860667,
+     "sha256": "ff5d6c0a1017c07de9ce4f19e63024d56f12a35431404c6a8ffe4a3c7e927fcc",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/hardwired-1.0/hardwired-1.0.apk",
+     "notes": [
+      "The first version: notifications with replies, files both ways, the clipboard and the battery, between your phone and your Mac"
+     ]
+    }
+   ]
+  },
+  {
    "id": "store",
    "package": "ro.matei.store",
    "name": "MA Store",
