@@ -457,6 +457,20 @@
    "icon": "icons/panel-fadbe311.png",
    "versions": [
     {
+     "name": "1.2",
+     "date": "2027-01-02",
+     "size": 3455343,
+     "sha256": "362e3f4e148776bf59c32e6f5aa3f5c5e7e3f1dddb84cab2061bfefcc62c5f76",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/panel-1.2/panel-1.2.apk",
+     "notes": [
+      "Music widgets belong to one player: you choose it when you add the widget, and it shows and controls only that app, never a video",
+      "71 new widgets: UV index, next alarm, big clocks, habits, exchange rates, quick settings, web search, proverbs, photos and more",
+      "Customize every widget: colors, background, transparency, corners, border, font and text size",
+      "Ten ready-made themes, one tap each",
+      "A widget can have its own city, time zone, stocks, news topic or text, and you choose what a tap opens"
+     ]
+    },
+    {
      "name": "1.1.1",
      "date": "2027-01-02",
      "size": 3348459,
