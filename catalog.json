@@ -227,6 +227,17 @@
    "icon": "icons/hboard-f503c798.png",
    "versions": [
     {
+     "name": "1.3.7",
+     "date": "2027-01-02",
+     "size": 28788655,
+     "sha256": "ae564bda89eb3ea4fc038a0c473fc3902f856346fa41fad5956bdfe3518add8b",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/hboard-1.3.7/hboard-1.3.7.apk",
+     "notes": [
+      "Hold the space bar and slide to move the cursor: left, right, up and down, in all three layouts",
+      "To choose the language, hold the emoji or language key"
+     ]
+    },
+    {
      "name": "1.3.6",
      "date": "2026-12-30",
      "size": 28788655,
