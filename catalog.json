@@ -433,6 +433,18 @@
    "icon": "icons/panel-fadbe311.png",
    "versions": [
     {
+     "name": "1.1",
+     "date": "2027-01-02",
+     "size": 3348467,
+     "sha256": "cff629ca7fe95f5025d5fd2ba1ad9764799fa765d878c451e4f51f942e9e87f3",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/panel-1.1/panel-1.1.apk",
+     "notes": [
+      "Describe a widget in your own words and Panel makes it, in Android, iOS or HyperOS style",
+      "The play button now also pauses while a song loads or when Panel can’t see the player, and it follows the music again after the phone cleans the background",
+      "City search finds the right city, also by its Romanian name"
+     ]
+    },
+    {
      "name": "1.0.1",
      "date": "2026-12-23",
      "size": 2374442,
