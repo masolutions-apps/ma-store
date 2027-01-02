@@ -433,6 +433,18 @@
    "icon": "icons/panel-fadbe311.png",
    "versions": [
     {
+     "name": "1.1.1",
+     "date": "2027-01-02",
+     "size": 3348459,
+     "sha256": "87f6e3544177bca29c508a6115641727e717b8484ead3c9af3599b8c1918ddf4",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/panel-1.1.1/panel-1.1.1.apk",
+     "notes": [
+      "The buttons of the music widgets work with Apple Music",
+      "Choose your music player in Settings: the music widgets show and control only that one",
+      "Play starts the player even when it is closed"
+     ]
+    },
+    {
      "name": "1.1",
      "date": "2027-01-02",
      "size": 3348467,
