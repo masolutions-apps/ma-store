@@ -128,6 +128,19 @@
    "icon": "icons/dial-74e48a9f.png",
    "versions": [
     {
+     "name": "1.2.1",
+     "date": "2027-01-02",
+     "size": 4390661,
+     "sha256": "742f78d5857f078669fb6e661312c144718bb615d8824a97eb666a4405e924e0",
+     "url": "https://github.com/masolutions-apps/ma-store/releases/download/dial-1.2.1/dial-1.2.1.apk",
+     "notes": [
+      "With Do Not Disturb on, contacts you allow are now recognised, so their calls can show on a locked phone",
+      "If the call screen doesn't open on a locked phone, Dial now opens it itself",
+      "Calls tells you when a phone setting may hide incoming calls on the lock screen, and takes you to it",
+      "Search, the All and Missed switch, the theme choice and contact groups are now made of the same glass as the bottom bar"
+     ]
+    },
+    {
      "name": "1.2",
      "date": "2026-12-26",
      "size": 4390653,
